@@ -4,5 +4,7 @@ accepts:
   max_diff_lines: 50
 gates:
   check: "false"
+limits:
+  per_author_per_week: 1
 metadata:
   label: "auto-oss"
