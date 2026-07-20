@@ -1,0 +1,8 @@
+version: 0
+accepts:
+  scopes: [docs, typo]
+  max_diff_lines: 50
+gates:
+  check: "test -f README.md"
+metadata:
+  label: "auto-oss"
