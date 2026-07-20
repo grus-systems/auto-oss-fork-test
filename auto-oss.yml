@@ -3,6 +3,6 @@ accepts:
   scopes: [docs, typo]
   max_diff_lines: 50
 gates:
-  check: "test -f README.md"
+  check: "false"
 metadata:
   label: "auto-oss"
